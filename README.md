@@ -1,12 +1,14 @@
 # Balneabilidade da Costa Baiana
 
+[![Acessar Dashboard](https://img.shields.io/badge/ACESSAR_DASHBOARD_INTERATIVO-00796B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pedrodiniz474.github.io/balneabilidade-bahia/)
+
 **Pedro Henrique Diniz Matos** · Python, Pandas, Jupyter, Power BI e JavaScript
 
 Onde e quando a água foi considerada imprópria para banho com maior frequência? Analisei **46.844 registros** de 136 pontos em sete regiões, de 8 de janeiro de 2007 a 9 de março de 2020.
 
 [Notebook da análise](notebooks/analise.ipynb) · [Resumo executivo em PowerPoint](relatorios/balneabilidade.pptx) · [Painel HTML para download](docs/index.html)
 
-Para explorar os gráficos, baixe o arquivo HTML pelo botão de download do GitHub e abra-o no navegador. Selecione **SSA** para comparar os percentuais de Salvador. O painel funciona offline.
+O dashboard está disponível online, sem necessidade de instalação. Explore os indicadores utilizando os filtros interativos por ano e região da costa. Também é possível baixar a versão HTML para utilização offline.
 
 ## Onde priorizar uma nova investigação?
 
